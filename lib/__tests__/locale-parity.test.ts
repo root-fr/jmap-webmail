@@ -11,6 +11,7 @@ import pl from '@/locales/pl/common.json';
 import pt from '@/locales/pt/common.json';
 import ru from '@/locales/ru/common.json';
 import uk from '@/locales/uk/common.json';
+import ar from '@/locales/ar/common.json';
 
 type Json = Record<string, unknown>;
 
@@ -23,12 +24,13 @@ function leafKeys(obj: Json, prefix = ''): string[] {
   });
 }
 
-const BUNDLES: Record<string, Json> = { en, de, es, fr, it: itLocale, ja, nl, pl, pt, ru, uk };
+const BUNDLES: Record<string, Json> = { en, de, es, fr, it: itLocale, ja, nl, pl, pt, ru, uk, ar };
 
 describe('locale parity', () => {
-  it('routing declares 11 locales including pl', () => {
+  it('routing declares 12 locales including pl and ar', () => {
     expect(routing.locales).toContain('pl');
-    expect(routing.locales).toHaveLength(11);
+    expect(routing.locales).toContain('ar');
+    expect(routing.locales).toHaveLength(12);
   });
 
   it('every declared locale has a message bundle', () => {
