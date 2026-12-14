@@ -17,6 +17,7 @@ const NATIVE_LANGUAGE_LABELS: Record<Locale, string> = {
   pt: 'Português',
   ru: 'Русский',
   uk: 'Українська',
+  ar: 'العربية',
 };
 
 export function LanguageSwitcher({ className }: { className?: string }) {

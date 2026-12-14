@@ -15,6 +15,7 @@ import plMessages from '@/locales/pl/common.json';
 import ptMessages from '@/locales/pt/common.json';
 import ruMessages from '@/locales/ru/common.json';
 import ukMessages from '@/locales/uk/common.json';
+import arMessages from '@/locales/ar/common.json';
 
 // Pre-loaded translations (loaded at build time, not runtime)
 const ALL_MESSAGES: Record<Locale, typeof enMessages> = {
@@ -29,6 +30,7 @@ const ALL_MESSAGES: Record<Locale, typeof enMessages> = {
   pt: ptMessages,
   ru: ruMessages,
   uk: ukMessages,
+  ar: arMessages,
 };
 
 interface IntlProviderProps {
